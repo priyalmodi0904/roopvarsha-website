@@ -114,7 +114,7 @@ function Collections() {
             </div>
 
             <a
-              href={`https://wa.me/8871151877?text=${encodeURIComponent(active.msg)}`}
+              href={`https://wa.me/918871151877?text=${encodeURIComponent(active.msg)}`}
               target="_blank"
               rel="noreferrer"
               className="whatsapp"
