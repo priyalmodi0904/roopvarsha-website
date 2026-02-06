@@ -84,7 +84,7 @@ function Header() {
   <a href="#about">About</a>
 
   <a
-    href="https://wa.me/8871151877"
+    href="https://wa.me/918871151877"
     className="whatsapp-btn"
     target="_blank"
     rel="noreferrer"

@@ -52,7 +52,7 @@ function VisitStore() {
           <div className="buttons" data-aos="fade-up"
   data-aos-delay="200">
             <a
-              href="https://wa.me/8871151877?text=Hi RoopVarsha, I want to visit your store."
+              href="https://wa.me/918871151877?text=Hi RoopVarsha, I want to visit your store."
               target="_blank"
               rel="noreferrer"
               className="btn whatsapp"

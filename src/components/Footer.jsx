@@ -27,7 +27,7 @@ function Footer() {
         <div className="social-icons">
 
   <a
-    href="https://wa.me/8871151877"
+    href="https://wa.me/918871151877"
     target="_blank"
     rel="noreferrer"
     aria-label="WhatsApp"
