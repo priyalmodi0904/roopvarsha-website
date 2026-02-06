@@ -1,0 +1,160 @@
+.footer {
+  background: #3F0D0D;
+  color: #faf7f2;
+  padding: 40px 20px 20px;
+}
+
+/* TOP */
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* BRAND */
+.footer-brand h3 {
+  margin: 0;
+  font-size: 22px;
+  color: #faf7f2;
+}
+
+.footer-brand p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.footer-brand span {
+  font-size: 13px;
+  color: #c9a24d;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: #faf7f2;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #c9a24d;
+}
+
+/* CONTACT */
+.footer-contact p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* WhatsApp */
+.footer-whatsapp {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 8px 14px;
+  background: #c9a24d;
+  color: #3F0D0D;
+  border-radius: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Instagram */
+.footer-instagram {
+  display: inline-block;
+  font-size: 14px;
+  color: #faf7f2;
+  text-decoration: none;
+}
+
+.footer-instagram:hover {
+  color: #c9a24d;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+  font-size: 13px;
+  color: #ddd;
+}
+
+/* ================= DESKTOP ================= */
+@media (min-width: 768px) {
+  .footer-top {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .footer-links {
+    align-items: flex-start;
+  }
+}
+/* SOCIAL ICON CONTAINER */
+.social-icons {
+  display: flex;
+  gap: 14px;      /* 🔥 GAP BETWEEN WHATSAPP & INSTA */
+  flex-wrap: wrap;
+}
+
+/* COMMON ICON BUTTON STYLE */
+/* ===== SOCIAL ICONS CONTAINER ===== */
+.social-icons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* ===== ICON BASE STYLE ===== */
+.social-icons a {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  font-size: 18px;
+
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+
+  color: #faf7f2;
+
+  transition: all 0.3s ease;
+}
+
+/* ===== HOVER GOLD EFFECT ===== */
+.social-icons a:hover {
+  background: #c9a24d;
+  color: #3F0D0D;
+  border-color: #c9a24d;
+
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+
+.footer-instagram:hover {
+  opacity: 0.9;
+}
+@media (max-width: 480px) {
+  .social-icons {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 768px) {
+  .social-icons {
+    justify-content: flex-start;
+    margin-top: 12px;
+  }
+}

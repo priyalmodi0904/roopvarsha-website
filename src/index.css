@@ -1,0 +1,74 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  padding-top: 90px;
+}
+@media (max-width: 768px) {
+  body {
+    padding-top: 80px;
+  }
+}
+body {
+  margin: 0;
+  padding-top: 64px;   /* Header height */
+}
+.nav a,
+.dropbtn {
+  color: #faf7f2;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* 👇 YAHI ADD KAR */
+.nav a,
+.dropbtn {
+  position: relative;
+}
+
+.nav a::after,
+.dropbtn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #c9a24d;
+  transition: width 0.3s ease;
+}
+
+.nav a:hover::after,
+.dropbtn:hover::after {
+  width: 100%;
+}
+/* NAV LINKS */
+.nav a,
+.dropbtn {
+  color: #faf7f2;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+/* GOLD LINE */
+.nav a::after,
+.dropbtn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;              /* FIXED */
+  width: 0%;
+  height: 2px;
+  background: #c9a24d;
+  transition: width 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav a:hover::after,
+.dropbtn:hover::after {
+  width: 100%;
+}
